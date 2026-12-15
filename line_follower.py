@@ -98,7 +98,7 @@ class RobustLineFollower:
         self.fork_tracker = ForkTracker(config.branch, config.num_slices)
         self.fork_detected = False
         self.needs_branch_decision = False
-        self.tracking_uncertain = False  # A gait controller must stop when True
+        self.tracking_uncertain = False
         self.pid = PIDController(
             kp=config.kp,
             ki=config.ki,
@@ -360,23 +360,13 @@ class RobustLineFollower:
         self.needs_branch_decision = result.needs_decision
         self.tracking_uncertain = result.tracking_uncertain
         if debug_roi is not None:
-            # Highlight all segmented line pixels, including unselected branches.
-            # The cyan spine below is the selected path, not the green mask.
-            selected_pixels = clean_mask > 0
-            tint = np.empty_like(debug_roi)
-            tint[:] = (0, 200, 0)
-            blended = cv2.addWeighted(debug_roi, 0.55, tint, 0.45, 0)
-            debug_roi[selected_pixels] = blended[selected_pixels]
-            for idx in range(1, self.cfg.num_slices):
-                y = debug_roi.shape[0] - idx * debug_roi.shape[0] // self.cfg.num_slices
-                cv2.line(debug_roi, (0, y), (w - 1, y), (100, 100, 100), 1)
             for point in centroids:
                 if point is not None:
                     cv2.circle(debug_roi, (int(point[0]), int(point[1])), 5, (0, 255, 255), -1)
 
         steering, err_px, e_lat, e_head, combined_err = self.compute_control(centroids, w, dt)
 
-        # A motor controller must also check needs_branch_decision and stop;
+        # A motor controller must check needs_branch_decision and tracking_uncertain;
         # zero steering alone does not command a robot to stop moving.
         if self.needs_branch_decision or self.tracking_uncertain:
             self.pid.reset()
@@ -437,20 +427,16 @@ class RobustLineFollower:
             cv2.arrowedLine(vis, (bx, by), (ux, uy), (255, 0, 255), 2, tipLength=0.12)
 
         # HUD banner
-        cv2.rectangle(vis, (0, 0), (w, 86), (20, 20, 20), -1)
-        status = "STOP: SELECT BRANCH" if self.needs_branch_decision else ("STOP: TRACK UNCERTAIN" if self.tracking_uncertain else ("FORK DETECTED" if self.fork_detected else ("HOLD_RECOVERY (LINE LOST)" if self.state.in_recovery else "TRACKING LINE")))
-        color = (0, 80, 255) if (self.state.in_recovery or self.tracking_uncertain or self.needs_branch_decision) else (0, 255, 0)
-        cv2.putText(vis, f"State: {status}", (12, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.53, color, 1)
-        preferred = self.fork_tracker.direction or "none"
-        locked = self.fork_tracker.locked_direction or "none"
-        cv2.putText(vis, f"Preference: {preferred} | Locked: {locked} | {self.fork_tracker.state}",
-                    (12, 42), cv2.FONT_HERSHEY_SIMPLEX, 0.48, (255, 255, 255), 1)
+        cv2.rectangle(vis, (0, 0), (w, 64), (20, 20, 20), -1)
+        status = "STOP: SELECT BRANCH" if self.needs_branch_decision else (f"FORK: {self.fork_tracker.direction}" if self.fork_detected else ("HOLD_RECOVERY (LINE LOST)" if self.state.in_recovery else "TRACKING LINE"))
+        color = (0, 80, 255) if self.state.in_recovery else (0, 255, 0)
+        cv2.putText(vis, f"State: {status}", (12, 24), cv2.FONT_HERSHEY_SIMPLEX, 0.62, color, 2)
         cv2.putText(
             vis,
             f"Line Err: {err_px:+.1f}px ({e_lat:+.2f}) | Head: {e_head:+.2f} | PID Err: {combined_err:+.2f} | Steer: {steering:+.2f}",
-            (12, 64),
+            (12, 50),
             cv2.FONT_HERSHEY_SIMPLEX,
-            0.43,
+            0.48,
             (255, 255, 255),
             1,
         )
