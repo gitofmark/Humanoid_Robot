@@ -7,6 +7,11 @@ over two frames, selects a left, straight, or right outgoing path, and matches
 that path in later frames. It does not reselect the preference every frame.
 Directions are relative to the camera image. A fork is a split in the physical
 line, not a Git branch.
+The camera window overlays all detected line pixels in green and draws the
+selected path in cyan with yellow slice points. Its banner always shows the
+next preference, the locked branch (if any), and the tracking state. During
+uncertainty no selected path is drawn; green alone does not mean a branch was
+selected. The second window remains the binary mask.
 
 ```sh
 python -m venv .venv

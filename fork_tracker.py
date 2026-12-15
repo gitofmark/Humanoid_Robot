@@ -28,6 +28,7 @@ class ForkTracker:
         self.clear_frames = clear_frames
         self.direction = None
         self._path = None
+        self.locked_direction = None
         self._shape = None
         self._fork_frames = 0
         self._clear_frames = 0
@@ -43,6 +44,7 @@ class ForkTracker:
     def reset(self) -> None:
         """Discard a lock only when a higher-level controller has made it safe."""
         self._path = None
+        self.locked_direction = None
         self._shape = None
         self._fork_frames = self._clear_frames = 0
         self.state = 'following'
@@ -173,6 +175,7 @@ class ForkTracker:
                 start = paths[0][0][0]
                 selected = min(paths, key=lambda p: abs(p[-1][0] - start))
             self._path = selected
+            self.locked_direction = self.direction
             self._shape = mask.shape
             self._clear_frames = 0
             self.state = 'committed'

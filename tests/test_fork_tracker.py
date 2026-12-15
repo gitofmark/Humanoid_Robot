@@ -104,5 +104,30 @@ class ForkTests(unittest.TestCase):
             ForkTracker('up')
 
 
+class VisualizationTests(unittest.TestCase):
+    def test_mask_overlay_and_preference_are_visible(self):
+        from unittest.mock import patch
+
+        follower = RobustLineFollower(LineFollowerConfig(thresh_method='otsu', branch='right'))
+        frame = cv2.cvtColor(255 - fork(), cv2.COLOR_GRAY2BGR)
+        follower.process_frame(frame, .033, True)  # confirm fork over two frames
+        original_put_text = cv2.putText
+        labels = []
+
+        def capture(image, text, *args, **kwargs):
+            labels.append(text)
+            return original_put_text(image, text, *args, **kwargs)
+
+        with patch('line_follower.cv2.putText', side_effect=capture):
+            _, _, vis, mask = follower.process_frame(frame, .033, True)
+        self.assertTrue(any('Preference: right' in text and 'Locked: right' in text for text in labels))
+        self.assertTrue(np.any(mask))
+        # At a segmented line pixel below the banner, the green overlay differs
+        # from the grayscale input. Both branches remain visible in the mask.
+        green_increase = vis[:, :, 1].astype(int) - frame[:, :, 1].astype(int)
+        self.assertTrue(np.any((mask[87:120, :155] > 0) & (green_increase[87:120, :155] > 0)))
+        self.assertTrue(np.any((mask[87:120, 165:] > 0) & (green_increase[87:120, 165:] > 0)))
+
+
 if __name__ == '__main__':
     unittest.main()
