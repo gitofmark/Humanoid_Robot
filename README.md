@@ -2,16 +2,11 @@
 
 The supplied six-slice line follower is in `line_follower.py`. `fork_tracker.py`
 traces connected white pixels in its cleaned line mask from the bottom upward.
-When the incoming path splits into separate runs, the tracker confirms the fork
-over two frames, selects a left, straight, or right outgoing path, and matches
-that path in later frames. It does not reselect the preference every frame.
+When the line splits, it follows the selected left, straight, or right path.
+It compares candidate paths across frames to maintain that selection instead of
+reselecting a branch on every frame.
 Directions are relative to the camera image. A fork is a split in the physical
 line, not a Git branch.
-The camera window overlays all detected line pixels in green and draws the
-selected path in cyan with yellow slice points. Its banner always shows the
-next preference, the locked branch (if any), and the tracking state. During
-uncertainty no selected path is drawn; green alone does not mean a branch was
-selected. The second window remains the binary mask.
 
 ```sh
 python -m venv .venv
@@ -29,15 +24,14 @@ before the next fork. Pass `None` to require a new decision. The existing
 `process_frame()` return values are unchanged. After each frame inspect
 `follower.fork_detected`, `follower.needs_branch_decision`, and
 `follower.tracking_uncertain`, and `follower.state.in_recovery`. An unresolved
-fork or uncertain path sets steering to zero, but
+fork or uncertain match sets steering to zero, but
 **the motor/gait controller must separately command a stop**; steering zero is
-not a stop command. A missing line outside a fork triggers the original recovery steering;
-it is not an obstacle or fall-safety system. While a fork is pending or locked,
-the controller must stop on uncertainty. The lock is retained on loss and can
-reacquire the same path; `follower.fork_tracker.reset()` explicitly discards it
-and should be called only after the robot has stopped and its route is known.
-Changing the preference during a lock affects the next fork, not the current one.
-After five frames with one matching full-length path, the lock is released.
+not a stop command. Changing preference during a fork affects the next fork, not the locked one.
+The lock is cleared automatically only after the junction reaches the lower
+image and a single path remains stable. If the lock cannot be recovered, stop
+the robot and call `follower.fork_tracker.reset()` only when it is safe to
+start tracking anew. A missing/lost line outside a fork triggers the original recovery steering;
+it is not an obstacle or fall-safety system.
 
 ## Competition limitations
 
@@ -50,10 +44,9 @@ safety systems remain to be implemented. Test with motors disabled first and
 calibrate thresholding, camera position and lighting on the actual ~5 cm black
 line. The row-run method assumes a visible, connected incoming line and branches;
 sharp horizontal junctions, occlusion, touching noise, and perspective can cause
-missed or incorrect decisions. Matching uses fixed image-space thresholds, not
-odometry or IMU compensation. It can stop on normal camera motion, mistakenly
-match another visually similar line, or release too soon if the other arm is
-briefly hidden for the five-frame clear period. It cannot guarantee physical
-branch identity through occlusion or when paths overlap in the image. Validate
-on recorded video and the actual robot; do not rely on it alone to prevent
-leaving the track.
+missed or incorrect decisions. It does not guarantee separation at a junction
+where branches overlap in the image, nor does it maintain a physical branch
+identity across occlusion. Path matching uses image coordinates without camera
+motion compensation; gait motion, similar branches, glare or occlusion can
+cause a false match or a stop. Do not rely on it alone to prevent leaving the
+track. Verify on recorded video and on the actual robot with motors disabled.
