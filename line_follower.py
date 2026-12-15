@@ -98,6 +98,7 @@ class RobustLineFollower:
         self.fork_tracker = ForkTracker(config.branch, config.num_slices)
         self.fork_detected = False
         self.needs_branch_decision = False
+        self.tracking_uncertain = False  # A gait controller must stop when True
         self.pid = PIDController(
             kp=config.kp,
             ki=config.ki,
@@ -357,6 +358,7 @@ class RobustLineFollower:
         centroids = result.centroids
         self.fork_detected = result.fork_detected
         self.needs_branch_decision = result.needs_decision
+        self.tracking_uncertain = result.tracking_uncertain
         if debug_roi is not None:
             for point in centroids:
                 if point is not None:
@@ -366,7 +368,7 @@ class RobustLineFollower:
 
         # A motor controller must also check needs_branch_decision and stop;
         # zero steering alone does not command a robot to stop moving.
-        if self.needs_branch_decision:
+        if self.needs_branch_decision or self.tracking_uncertain:
             self.pid.reset()
             steering = 0.0
 
@@ -426,7 +428,7 @@ class RobustLineFollower:
 
         # HUD banner
         cv2.rectangle(vis, (0, 0), (w, 64), (20, 20, 20), -1)
-        status = "STOP: SELECT BRANCH" if self.needs_branch_decision else (f"FORK: {self.fork_tracker.direction}" if self.fork_detected else ("HOLD_RECOVERY (LINE LOST)" if self.state.in_recovery else "TRACKING LINE"))
+        status = "STOP: SELECT BRANCH" if self.needs_branch_decision else ("STOP: TRACK UNCERTAIN" if self.tracking_uncertain else (f"FORK: {self.fork_tracker.direction}" if self.fork_detected else ("HOLD_RECOVERY (LINE LOST)" if self.state.in_recovery else "TRACKING LINE")))
         color = (0, 80, 255) if self.state.in_recovery else (0, 255, 0)
         cv2.putText(vis, f"State: {status}", (12, 24), cv2.FONT_HERSHEY_SIMPLEX, 0.62, color, 2)
         cv2.putText(
