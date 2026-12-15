@@ -98,7 +98,6 @@ class RobustLineFollower:
         self.fork_tracker = ForkTracker(config.branch, config.num_slices)
         self.fork_detected = False
         self.needs_branch_decision = False
-        self.tracking_uncertain = False
         self.pid = PIDController(
             kp=config.kp,
             ki=config.ki,
@@ -358,7 +357,6 @@ class RobustLineFollower:
         centroids = result.centroids
         self.fork_detected = result.fork_detected
         self.needs_branch_decision = result.needs_decision
-        self.tracking_uncertain = result.tracking_uncertain
         if debug_roi is not None:
             for point in centroids:
                 if point is not None:
@@ -366,9 +364,9 @@ class RobustLineFollower:
 
         steering, err_px, e_lat, e_head, combined_err = self.compute_control(centroids, w, dt)
 
-        # A motor controller must check needs_branch_decision and tracking_uncertain;
+        # A motor controller must also check needs_branch_decision and stop;
         # zero steering alone does not command a robot to stop moving.
-        if self.needs_branch_decision or self.tracking_uncertain:
+        if self.needs_branch_decision:
             self.pid.reset()
             steering = 0.0
 
