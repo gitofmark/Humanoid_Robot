@@ -1,0 +1,710 @@
+{
+  "batch": 1,
+  "offset": 0,
+  "id_range": [
+    "0000000001",
+    "0000000115"
+  ],
+  "voices": [
+    {
+      "voice_name": "v00",
+      "speaker_id": 0,
+      "engine_voice_id": "voice-00",
+      "style": "male, narration",
+      "items": [
+        {
+          "id": "0000000001",
+          "text": "Having complete focus on a recipe, and not allowing yourself to be distracted by your thoughts, can have a therapeutic effect.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 1
+        },
+        {
+          "id": "0000000002",
+          "text": "Baking is very good for focusing the mind because it often relies on very exact measurements.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 2
+        },
+        {
+          "id": "0000000003",
+          "text": "But we can eat in the summer on the balcony and in the winter in the living room.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 3
+        },
+        {
+          "id": "0000000004",
+          "text": "I got the habit of visiting the church cemetery from my father, and of reading the newspaper, too.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 4
+        },
+        {
+          "id": "0000000005",
+          "text": "The monkey climbed up the tree and looked down at the river and the lake every day.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 5
+        },
+        {
+          "id": "0000000006",
+          "text": "And after that, the monkey climbed down from the tree and went to the riverside.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 6
+        },
+        {
+          "id": "0000000007",
+          "text": "You say that you are rich and then you say that you do not want to draw the attention to yourself.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 7
+        },
+        {
+          "id": "0000000008",
+          "text": "This blueberry coffee cake is my go-to recipe for all of our holiday get-togethers, because it's perfect for breakfast or dessert.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 8
+        },
+        {
+          "id": "0000000009",
+          "text": "While the oil heats, dredge the chops in the flour, batting off any extra, then in the egg, then in the bread crumbs.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 9
+        },
+        {
+          "id": "0000000010",
+          "text": "I'm telling you, the charming, graceful sick person is just a myth, an urban legend.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 10
+        }
+      ],
+      "prompt_text": "Having complete focus on a recipe, and not allowing yourself to be distracted by your thoughts, can have a therapeutic effect.\n\nBaking is very good for focusing the mind because it often relies on very exact measurements.\n\nBut we can eat in the summer on the balcony and in the winter in the living room.\n\nI got the habit of visiting the church cemetery from my father, and of reading the newspaper, too.\n\nThe monkey climbed up the tree and looked down at the river and the lake every day.\n\nAnd after that, the monkey climbed down from the tree and went to the riverside.\n\nYou say that you are rich and then you say that you do not want to draw the attention to yourself.\n\nThis blueberry coffee cake is my go-to recipe for all of our holiday get-togethers, because it's perfect for breakfast or dessert.\n\nWhile the oil heats, dredge the chops in the flour, batting off any extra, then in the egg, then in the bread crumbs.\n\nI'm telling you, the charming, graceful sick person is just a myth, an urban legend.",
+      "raw_audio": "/tmp/piper_raw/b1_v00.mp3"
+    },
+    {
+      "voice_name": "v01",
+      "speaker_id": 1,
+      "engine_voice_id": "voice-01",
+      "style": "female, narration",
+      "items": [
+        {
+          "id": "0000000011",
+          "text": "This was matched by a dive downward by bassoons, bass clarinet, trombones and bass tuba.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 11
+        },
+        {
+          "id": "0000000012",
+          "text": "They helped finish off his birthday cake, while his other family enjoyed a cake too.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 12
+        },
+        {
+          "id": "0000000013",
+          "text": "The development is set to transform an old industrial site into an interconnected smart city.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 13
+        },
+        {
+          "id": "0000000014",
+          "text": "Reasonably priced salads, crepes, fresh fish and a large selection of ice cream are served.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 14
+        },
+        {
+          "id": "0000000016",
+          "text": "Okay, but I want the furniture in the living room to be yellow and dark blue.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 16
+        },
+        {
+          "id": "0000000017",
+          "text": "he was obsessed with tales of former students who had become some kind of famous.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 17
+        },
+        {
+          "id": "0000000018",
+          "text": "First, she told each of them how they had made a difference to her and the class.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 18
+        },
+        {
+          "id": "0000000019",
+          "text": "He would rather sit and read the paper and drink a cup of coffee.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 19
+        },
+        {
+          "id": "0000000020",
+          "text": "Afterwards, the teacher decided to do a class project to see what kind of impact the recognition would have on a community.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 20
+        },
+        {
+          "id": "0000000021",
+          "text": "He was just a guy who saw a dirty girl on the street who needed to eat.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 21
+        }
+      ],
+      "prompt_text": "This was matched by a dive downward by bassoons, bass clarinet, trombones and bass tuba.\n\nThey helped finish off his birthday cake, while his other family enjoyed a cake too.\n\nThe development is set to transform an old industrial site into an interconnected smart city.\n\nReasonably priced salads, crepes, fresh fish and a large selection of ice cream are served.\n\nOkay, but I want the furniture in the living room to be yellow and dark blue.\n\nhe was obsessed with tales of former students who had become some kind of famous.\n\nFirst, she told each of them how they had made a difference to her and the class.\n\nHe would rather sit and read the paper and drink a cup of coffee.\n\nAfterwards, the teacher decided to do a class project to see what kind of impact the recognition would have on a community.\n\nHe was just a guy who saw a dirty girl on the street who needed to eat.",
+      "raw_audio": "/tmp/piper_raw/b1_v01.mp3"
+    },
+    {
+      "voice_name": "v02",
+      "speaker_id": 2,
+      "engine_voice_id": "voice-02",
+      "style": "male, conversational",
+      "items": [
+        {
+          "id": "0000000022",
+          "text": "Last Thursday, wildlife care specialists noticed the snow leopard had a cough and nasal discharge, the zoo said in a new release.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 22
+        },
+        {
+          "id": "0000000023",
+          "text": "I decided on my light jacket, pulled it on, and leashed up my bigger dog, Fluffy, to walk first.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 23
+        },
+        {
+          "id": "0000000024",
+          "text": "The snow leopard appears to be doing well and is showing no additional symptoms, the zoo said.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 24
+        },
+        {
+          "id": "0000000025",
+          "text": "She wishes she can run into the \"business man\" who bought her lunches, and say something.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 25
+        },
+        {
+          "id": "0000000026",
+          "text": "You only think about the earth, but you should also consider the sky and the sea.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 26
+        },
+        {
+          "id": "0000000027",
+          "text": "It is the water that is the basis of life and drawn up by the clouds from the deep sea.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 27
+        },
+        {
+          "id": "0000000028",
+          "text": "Every week my father would call the boy and get a \"generic\" answering-machine message.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 28
+        },
+        {
+          "id": "0000000029",
+          "text": "It is so nice that every time you look at a sunflower, the whole world starts to smile.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 29
+        },
+        {
+          "id": "0000000030",
+          "text": "I may be scarce, but I am precious for I serve the needs of human life.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 30
+        },
+        {
+          "id": "0000000031",
+          "text": "Red is the colour of passion and of love, the red rose, the poinsettia and the poppy.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 31
+        }
+      ],
+      "prompt_text": "Last Thursday, wildlife care specialists noticed the snow leopard had a cough and nasal discharge, the zoo said in a new release.\n\nI decided on my light jacket, pulled it on, and leashed up my bigger dog, Fluffy, to walk first.\n\nThe snow leopard appears to be doing well and is showing no additional symptoms, the zoo said.\n\nShe wishes she can run into the \"business man\" who bought her lunches, and say something.\n\nYou only think about the earth, but you should also consider the sky and the sea.\n\nIt is the water that is the basis of life and drawn up by the clouds from the deep sea.\n\nEvery week my father would call the boy and get a \"generic\" answering-machine message.\n\nIt is so nice that every time you look at a sunflower, the whole world starts to smile.\n\nI may be scarce, but I am precious for I serve the needs of human life.\n\nRed is the colour of passion and of love, the red rose, the poinsettia and the poppy.",
+      "raw_audio": "/tmp/piper_raw/b1_v02.mp3"
+    },
+    {
+      "voice_name": "v03",
+      "speaker_id": 3,
+      "engine_voice_id": "voice-03",
+      "style": "male, narration, deep steady read (selected)",
+      "items": [
+        {
+          "id": "0000000032",
+          "text": "When they had all gone and come back, he called them together to describe what they had seen.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 32
+        },
+        {
+          "id": "0000000033",
+          "text": "People love it, as it was laden with blossoms that smelled so sweet and looked so beautiful.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 33
+        },
+        {
+          "id": "0000000034",
+          "text": "I truly witnessed a love that brought me to tears when I got home from work last night.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 34
+        },
+        {
+          "id": "0000000035",
+          "text": "Only by forgetting can you walk towards the kind of life that you want with lighter steps.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 35
+        },
+        {
+          "id": "0000000036",
+          "text": "I do not know if you are slow or fast, but I do know that you helped me, and that you are still climbing.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 36
+        },
+        {
+          "id": "0000000037",
+          "text": "When I was younger, I always knew my parents were working hard for the family.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 37
+        },
+        {
+          "id": "0000000038",
+          "text": "As I told him my name was Angela, my mom handed me the soup ladle and hair net to start getting to work.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 38
+        },
+        {
+          "id": "0000000039",
+          "text": "A familiar man called me back saying he thought I left something in our mailbox.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 39
+        },
+        {
+          "id": "0000000040",
+          "text": "I reached in and pulled out a huge manila envelope that was bulky, but I couldn't tell what was in it.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 40
+        },
+        {
+          "id": "0000000041",
+          "text": "She opened the first red box, then she found our first super expensive rent bill.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 41
+        }
+      ],
+      "prompt_text": "When they had all gone and come back, he called them together to describe what they had seen.\n\nPeople love it, as it was laden with blossoms that smelled so sweet and looked so beautiful.\n\nI truly witnessed a love that brought me to tears when I got home from work last night.\n\nOnly by forgetting can you walk towards the kind of life that you want with lighter steps.\n\nI do not know if you are slow or fast, but I do know that you helped me, and that you are still climbing.\n\nWhen I was younger, I always knew my parents were working hard for the family.\n\nAs I told him my name was Angela, my mom handed me the soup ladle and hair net to start getting to work.\n\nA familiar man called me back saying he thought I left something in our mailbox.\n\nI reached in and pulled out a huge manila envelope that was bulky, but I couldn't tell what was in it.\n\nShe opened the first red box, then she found our first super expensive rent bill.",
+      "raw_audio": "/tmp/piper_raw/b1_v03.mp3"
+    },
+    {
+      "voice_name": "v04",
+      "speaker_id": 4,
+      "engine_voice_id": "voice-04",
+      "style": "male, conversational",
+      "items": [
+        {
+          "id": "0000000043",
+          "text": "I had a feeling I knew who had sent it, but didn't want to tell my mom.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 43
+        },
+        {
+          "id": "0000000044",
+          "text": "It was still dark outside, so I felt my way to the wall switch and turned on the light.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 44
+        },
+        {
+          "id": "0000000045",
+          "text": "I got dressed quickly because I knew both of my dogs would be eager to get outside for their morning walk.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 45
+        },
+        {
+          "id": "0000000046",
+          "text": "Oh, it had been cold and snowy two days ago, and warm and rainy yesterday.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 46
+        },
+        {
+          "id": "0000000047",
+          "text": "I had forgotten to check the weather report for today, however, so I wasn't sure if I needed my light jacket or my heavy coat.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 47
+        },
+        {
+          "id": "0000000048",
+          "text": "I can still remember gazing endlessly at the photographs of granite peaks, roaring waterfalls and magnificent wildlife, and daydreaming about wandering in those landscapes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 48
+        },
+        {
+          "id": "0000000049",
+          "text": "A single serving of whole grains is one slice of whole-grain bread, or a half cup of oats, or a half cup of brown rice.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 49
+        },
+        {
+          "id": "0000000050",
+          "text": "Eating the whole grain, as our ancestors used to do, provides a host of benefits to the body that are lost when the grain is processed.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 50
+        },
+        {
+          "id": "0000000051",
+          "text": "While my dog sniffed the ground, I opened my heart to the wonder of Nature's creation.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 51
+        },
+        {
+          "id": "0000000052",
+          "text": "In all of its sweet seasons here, it had never failed to touch my soul.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 52
+        }
+      ],
+      "prompt_text": "I had a feeling I knew who had sent it, but didn't want to tell my mom.\n\nIt was still dark outside, so I felt my way to the wall switch and turned on the light.\n\nI got dressed quickly because I knew both of my dogs would be eager to get outside for their morning walk.\n\nOh, it had been cold and snowy two days ago, and warm and rainy yesterday.\n\nI had forgotten to check the weather report for today, however, so I wasn't sure if I needed my light jacket or my heavy coat.\n\nI can still remember gazing endlessly at the photographs of granite peaks, roaring waterfalls and magnificent wildlife, and daydreaming about wandering in those landscapes.\n\nA single serving of whole grains is one slice of whole-grain bread, or a half cup of oats, or a half cup of brown rice.\n\nEating the whole grain, as our ancestors used to do, provides a host of benefits to the body that are lost when the grain is processed.\n\nWhile my dog sniffed the ground, I opened my heart to the wonder of Nature's creation.\n\nIn all of its sweet seasons here, it had never failed to touch my soul.",
+      "raw_audio": "/tmp/piper_raw/b1_v04.mp3"
+    },
+    {
+      "voice_name": "v05",
+      "speaker_id": 5,
+      "engine_voice_id": "voice-05",
+      "style": "male, educational",
+      "items": [
+        {
+          "id": "0000000053",
+          "text": "The flour in white breads, bagels, pastries and pasta has lost the grain's fibre-rich outer layer during the refining process.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 53
+        },
+        {
+          "id": "0000000054",
+          "text": "It had heated my heart on the coldest days and lighted my spirit on the darkest nights.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 54
+        },
+        {
+          "id": "0000000055",
+          "text": "Then I thanked Nature for the love that created the moon, the stars, and me.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 55
+        },
+        {
+          "id": "0000000056",
+          "text": "I don't often eat lunch at work, and tend to just work through the day and eat dinner when I get home.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 56
+        },
+        {
+          "id": "0000000057",
+          "text": "I was having a bad day, it was around four P M and I was struggling to make things happen.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 57
+        },
+        {
+          "id": "0000000058",
+          "text": "Gave my twenty-eight-year-old self a snack and a juice box and it was the most caring thing I've ever had a boss do.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 58
+        },
+        {
+          "id": "0000000059",
+          "text": "One day my little dog Milo escaped the fenced yard of a friend in Vancouver and ran off.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 59
+        },
+        {
+          "id": "0000000060",
+          "text": "Yellowstone National Park also serves as a time capsule, a sort of 'land that time forgot' in terms of wildlife.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 60
+        },
+        {
+          "id": "0000000061",
+          "text": "Small incremental changes in your diet to increase whole-grain intake will make a difference over time.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 61
+        },
+        {
+          "id": "0000000062",
+          "text": "They waited for me in a grocery store parking lot until I came to pick him up.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 62
+        }
+      ],
+      "prompt_text": "The flour in white breads, bagels, pastries and pasta has lost the grain's fibre-rich outer layer during the refining process.\n\nIt had heated my heart on the coldest days and lighted my spirit on the darkest nights.\n\nThen I thanked Nature for the love that created the moon, the stars, and me.\n\nI don't often eat lunch at work, and tend to just work through the day and eat dinner when I get home.\n\nI was having a bad day, it was around four P M and I was struggling to make things happen.\n\nGave my twenty-eight-year-old self a snack and a juice box and it was the most caring thing I've ever had a boss do.\n\nOne day my little dog Milo escaped the fenced yard of a friend in Vancouver and ran off.\n\nYellowstone National Park also serves as a time capsule, a sort of 'land that time forgot' in terms of wildlife.\n\nSmall incremental changes in your diet to increase whole-grain intake will make a difference over time.\n\nThey waited for me in a grocery store parking lot until I came to pick him up.",
+      "raw_audio": "/tmp/piper_raw/b1_v05.mp3"
+    },
+    {
+      "voice_name": "v06",
+      "speaker_id": 6,
+      "engine_voice_id": "voice-06",
+      "style": "male, narration",
+      "items": [
+        {
+          "id": "0000000063",
+          "text": "As we know, men often discover their affinity to each other by the mutual love.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 63
+        },
+        {
+          "id": "0000000064",
+          "text": "The book he gave me was really interesting despite the strange title it had.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 64
+        },
+        {
+          "id": "0000000065",
+          "text": "Here is another reason to get serious about saving – it is a new year.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 65
+        },
+        {
+          "id": "0000000067",
+          "text": "Although the occasion isn't going to turn us into smart savers, it sure is a good reminder.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 67
+        },
+        {
+          "id": "0000000068",
+          "text": "We all have our own methods of dealing with money, but here are a couple of saving tricks that will grow your money.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 68
+        },
+        {
+          "id": "0000000069",
+          "text": "Here's how you can maximize your peach perfection with recipe ideas for breakfast, lunch, dinner – and dessert, of course.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 69
+        },
+        {
+          "id": "0000000070",
+          "text": "Time is of no account with great thoughts, which are as fresh today as when they first passed through their author’s minds, ages ago.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 70
+        },
+        {
+          "id": "0000000071",
+          "text": "Overnight oats are a trend that's not going away anytime soon, and summer is the ideal time to embrace this chilled-out breakfast dish.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 71
+        },
+        {
+          "id": "0000000072",
+          "text": "Books introduce us into the best society, they bring us into the presence of the greatest minds that have ever lived.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 72
+        },
+        {
+          "id": "0000000073",
+          "text": "You can experiment with these grains by incorporating them in small amounts into your morning bowl of oatmeal.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 73
+        }
+      ],
+      "prompt_text": "As we know, men often discover their affinity to each other by the mutual love.\n\nThe book he gave me was really interesting despite the strange title it had.\n\nHere is another reason to get serious about saving – it is a new year.\n\nAlthough the occasion isn't going to turn us into smart savers, it sure is a good reminder.\n\nWe all have our own methods of dealing with money, but here are a couple of saving tricks that will grow your money.\n\nHere's how you can maximize your peach perfection with recipe ideas for breakfast, lunch, dinner – and dessert, of course.\n\nTime is of no account with great thoughts, which are as fresh today as when they first passed through their author’s minds, ages ago.\n\nOvernight oats are a trend that's not going away anytime soon, and summer is the ideal time to embrace this chilled-out breakfast dish.\n\nBooks introduce us into the best society, they bring us into the presence of the greatest minds that have ever lived.\n\nYou can experiment with these grains by incorporating them in small amounts into your morning bowl of oatmeal.",
+      "raw_audio": "/tmp/piper_raw/b1_v06.mp3"
+    },
+    {
+      "voice_name": "v07",
+      "speaker_id": 7,
+      "engine_voice_id": "voice-07",
+      "style": "male, conversational",
+      "items": [
+        {
+          "id": "0000000074",
+          "text": "The Park has been a global leader in establishing the range of possibilities and approaches to caring for wild animals and landscapes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 74
+        },
+        {
+          "id": "0000000076",
+          "text": "Fire up the grill, and give your peaches a little heat, to turn them into a sweetly charred accompaniment for a number of dishes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 76
+        },
+        {
+          "id": "0000000078",
+          "text": "The place is quite remote and is perfect for a relaxed swim before going for your meal.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 78
+        },
+        {
+          "id": "0000000080",
+          "text": "Their experience becomes ours, and we feel as if we were, in a measure, actors with them in the scenes which they describe.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 80
+        },
+        {
+          "id": "0000000081",
+          "text": "The paste adds umami, while coriander powder gives it an earthy lift, which balances the heaviness of the pork belly.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 81
+        },
+        {
+          "id": "0000000083",
+          "text": "They kept on walking until they found an oasis, where they decided to take a bath.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 83
+        },
+        {
+          "id": "0000000084",
+          "text": "Grilled peaches become the star of the show in a big salad, like this quinoa, peach and summer vegetable salad that works as a main course.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 84
+        },
+        {
+          "id": "0000000086",
+          "text": "Consuming fresh tomatoes with a source of fat, such as olive oil, is a great way to boost lycopene absorption, she said.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 86
+        },
+        {
+          "id": "0000000087",
+          "text": "But even this description is an understatement – the otherworldly nature of the area simply evokes awe.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 87
+        },
+        {
+          "id": "0000000088",
+          "text": "When it comes down to it, almost anything can be a salad or a sandwich – the potential combinations are endless.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 88
+        }
+      ],
+      "prompt_text": "The Park has been a global leader in establishing the range of possibilities and approaches to caring for wild animals and landscapes.\n\nFire up the grill, and give your peaches a little heat, to turn them into a sweetly charred accompaniment for a number of dishes.\n\nThe place is quite remote and is perfect for a relaxed swim before going for your meal.\n\nTheir experience becomes ours, and we feel as if we were, in a measure, actors with them in the scenes which they describe.\n\nThe paste adds umami, while coriander powder gives it an earthy lift, which balances the heaviness of the pork belly.\n\nThey kept on walking until they found an oasis, where they decided to take a bath.\n\nGrilled peaches become the star of the show in a big salad, like this quinoa, peach and summer vegetable salad that works as a main course.\n\nConsuming fresh tomatoes with a source of fat, such as olive oil, is a great way to boost lycopene absorption, she said.\n\nBut even this description is an understatement – the otherworldly nature of the area simply evokes awe.\n\nWhen it comes down to it, almost anything can be a salad or a sandwich – the potential combinations are endless.",
+      "raw_audio": "/tmp/piper_raw/b1_v07.mp3"
+    },
+    {
+      "voice_name": "v08",
+      "speaker_id": 8,
+      "engine_voice_id": "voice-08",
+      "style": "male, educational",
+      "items": [
+        {
+          "id": "0000000089",
+          "text": "And if you want to pile on more ingredients, you'll find ways to make a tomato sandwich every day of the week.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 89
+        },
+        {
+          "id": "0000000090",
+          "text": "I once saw nine different grizzly bears in one day and had almost forty bighorn sheep wander with me one day as I ate my lunch.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 90
+        },
+        {
+          "id": "0000000091",
+          "text": "Or simply drizzle them with balsamic vinegar and quality olive oil along with a sprinkling of flaky sea salt and serve as a fruit salad.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 91
+        },
+        {
+          "id": "0000000092",
+          "text": "What was then said and thought still speaks to us as vividly as ever from the printed page.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 92
+        },
+        {
+          "id": "0000000093",
+          "text": "The only effect of time has been to sift out the bad products, for nothing in literature can long survive but what is really good.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 93
+        },
+        {
+          "id": "0000000094",
+          "text": "There is no sandy beach, but if you like rocks and deep waters, it is the perfect place.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 94
+        },
+        {
+          "id": "0000000095",
+          "text": "Turn it into the base for a Cobb salad with as many tomatoes and leftover fridge elements as you can handle.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 95
+        },
+        {
+          "id": "0000000096",
+          "text": "It's worthwhile mentioning that just a few hundred metres away there is an access to the sea.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 96
+        },
+        {
+          "id": "0000000097",
+          "text": "Try this recipe as a start, and pick and choose add-ins like roasted red peppers and marinated chickpeas to suit your tastes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 97
+        },
+        {
+          "id": "0000000098",
+          "text": "We also recommend the grilled choices where you get a variety of fresh meat and fish dishes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 98
+        }
+      ],
+      "prompt_text": "And if you want to pile on more ingredients, you'll find ways to make a tomato sandwich every day of the week.\n\nI once saw nine different grizzly bears in one day and had almost forty bighorn sheep wander with me one day as I ate my lunch.\n\nOr simply drizzle them with balsamic vinegar and quality olive oil along with a sprinkling of flaky sea salt and serve as a fruit salad.\n\nWhat was then said and thought still speaks to us as vividly as ever from the printed page.\n\nThe only effect of time has been to sift out the bad products, for nothing in literature can long survive but what is really good.\n\nThere is no sandy beach, but if you like rocks and deep waters, it is the perfect place.\n\nTurn it into the base for a Cobb salad with as many tomatoes and leftover fridge elements as you can handle.\n\nIt's worthwhile mentioning that just a few hundred metres away there is an access to the sea.\n\nTry this recipe as a start, and pick and choose add-ins like roasted red peppers and marinated chickpeas to suit your tastes.\n\nWe also recommend the grilled choices where you get a variety of fresh meat and fish dishes.",
+      "raw_audio": "/tmp/piper_raw/b1_v08.mp3"
+    },
+    {
+      "voice_name": "v09",
+      "speaker_id": 9,
+      "engine_voice_id": "voice-09",
+      "style": "male, advertising",
+      "items": [
+        {
+          "id": "0000000099",
+          "text": "Instead, stir up a no-cook tomato sauce that practically explodes with the juiciness of fresh tomatoes.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 99
+        },
+        {
+          "id": "0000000100",
+          "text": "The dish is topped with crushed red and green chili, and you can heap it over rice, or scoop it all up with a buttered baguette.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 100
+        },
+        {
+          "id": "0000000101",
+          "text": "As a restaurant owner I knew this thing was gold the moment I saw it.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 101
+        },
+        {
+          "id": "0000000102",
+          "text": "The chef is the mother of the family, and the majority of the ingredients used for the dishes are produced by the same family.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 102
+        },
+        {
+          "id": "0000000107",
+          "text": "It is perfect for families since the kids can safely run around and play in the garden.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 107
+        },
+        {
+          "id": "0000000108",
+          "text": "If you can't stand the heat, get out of the kitchen and fire up the grill.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 108
+        },
+        {
+          "id": "0000000110",
+          "text": "Foil packet meals are quite possibly the easiest way to grill with very little mess and clean-up.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 110
+        },
+        {
+          "id": "0000000113",
+          "text": "Surrounded by olive groves and a beautiful garden, it is the perfect place to relax and enjoy a beautiful dinner or lunch.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 113
+        },
+        {
+          "id": "0000000114",
+          "text": "If chips and salsa are all you have an appetite for, make homemade salsa by charring whole tomatoes, peppers and onions on the grill.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 114
+        },
+        {
+          "id": "0000000115",
+          "text": "Any device that saves us time on any task is worth its weight in gold.",
+          "source": "0000000001_0300000050_General.txt",
+          "source_line": 115
+        }
+      ],
+      "prompt_text": "Instead, stir up a no-cook tomato sauce that practically explodes with the juiciness of fresh tomatoes.\n\nThe dish is topped with crushed red and green chili, and you can heap it over rice, or scoop it all up with a buttered baguette.\n\nAs a restaurant owner I knew this thing was gold the moment I saw it.\n\nThe chef is the mother of the family, and the majority of the ingredients used for the dishes are produced by the same family.\n\nIt is perfect for families since the kids can safely run around and play in the garden.\n\nIf you can't stand the heat, get out of the kitchen and fire up the grill.\n\nFoil packet meals are quite possibly the easiest way to grill with very little mess and clean-up.\n\nSurrounded by olive groves and a beautiful garden, it is the perfect place to relax and enjoy a beautiful dinner or lunch.\n\nIf chips and salsa are all you have an appetite for, make homemade salsa by charring whole tomatoes, peppers and onions on the grill.\n\nAny device that saves us time on any task is worth its weight in gold.",
+      "raw_audio": "/tmp/piper_raw/b1_v09.mp3"
+    }
+  ]
+}

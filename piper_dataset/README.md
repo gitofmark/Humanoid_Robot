@@ -1,5 +1,61 @@
 # Piper voice dataset
 
+Two layouts live here. `dataset/` is the batch pipeline specified in
+[`RULES.md`](RULES.md) and is what the Colab notebook should consume;
+`<voice>/` directories (`voice-03/`) are the original per-voice build and are
+kept as-is.
+
+## dataset/ -- batch pipeline
+
+```
+dataset/
+├── wav/<id>.wav                 22050 Hz, 16-bit mono
+├── metadata.csv                 <id>|<voice_name>|<text>
+├── metadata_ljspeech.csv        <id>|<text>
+├── metadata_piper.csv           <id>|<speaker_id>|<text>
+├── speakers.json                voice_name -> speaker_id, style, engine voice
+├── timestamps/batch-<N>.json    durations, segments, word timings, confidence
+└── state.json                   next_offset + processed-ID ledger
+```
+
+One batch is 100 lines, 10 clips each for 10 voices. Batch 1 covers
+`0000000001`-`0000000115`; `state.json` holds the offset, so the next run picks
+up automatically and no ID can repeat.
+
+Pipeline per batch:
+
+```sh
+python piper_dataset/tools/batch_plan.py --batch 2     # pick lines, build prompts
+# one generate_speech call per voice using the printed prompt_text (10 calls)
+python piper_dataset/tools/split_batch.py --batch 2    # split, trim, align, write
+python piper_dataset/tools/validate_batch.py --expect 200
+```
+
+### How the split works, and its confidence
+
+Each voice is synthesized as a single take containing its 10 lines separated by
+blank lines. `split_batch.py` finds every voiced run with an energy VAD, then a
+dynamic program partitions those runs into exactly 10 groups, scoring each
+candidate by:
+
+* **rate fit** -- a group's speech time should equal `syllables / rate`, where
+  `rate` is the voice's fitted articulation rate (re-fitted over 5 iterations);
+  deviation beyond 12% is penalized linearly;
+* **pause reward** -- cuts are rewarded by `log(pause length)`, and cuts in
+  pauses under 150 ms are effectively forbidden, so a clip never ends mid-phrase.
+
+Each clip records `boundary_confidence` (`high`/`medium`/`low`) from how far the
+chosen cuts stand out among the take's pauses, plus `cut_pause_percentile`.
+Batch 1: 10 high, 90 medium, 0 low. Voices whose generator emits uniformly long
+pauses (every pause 250-500 ms) cannot be split with certainty without ASR --
+for those, re-check with Whisper in Colab before trusting the transcript pair
+beyond training.
+
+**Size:** 100 clips of WAV is ~25 MB. Committing ten such batches would add
+~250 MB to git; switch to one zip per batch or git-lfs by batch 2-3.
+
+---
+
 Training data for [Piper](https://github.com/rhasspy/piper) TTS voices, generated
 from the text corpora in this repo:
 
