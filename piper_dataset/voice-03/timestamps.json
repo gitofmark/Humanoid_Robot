@@ -1,0 +1,953 @@
+{
+  "voice": "voice-03",
+  "voice_id": "voice-03",
+  "language": "en",
+  "tier": "selected",
+  "sample_rate": 22050,
+  "alignment": {
+    "method": "vad+syllable-weighted-known-text",
+    "whisper_used": false,
+    "whisper_unavailable_reason": "Whisper model weights are hosted on openaipublic.azureedge.net and huggingface.co, which are unreachable from the build environment.",
+    "word_timing_accuracy": "approximate (+/- ~1 syllable)",
+    "segment_timing_accuracy": "measured from silence boundaries"
+  },
+  "clip_count": 10,
+  "total_duration_s": 36.189,
+  "clips": [
+    {
+      "id": "v03_g0002",
+      "wav": "wavs/v03_g0002.wav",
+      "text": "Baking is very good for focusing the mind because it often relies on very exact measurements.",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 2,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 6.336,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 6.687,
+        "start_s": 0.13,
+        "end_s": 6.465
+      },
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 2.804,
+          "dur": 2.774
+        },
+        {
+          "start": 3.153,
+          "end": 6.306,
+          "dur": 3.153
+        }
+      ],
+      "words": [
+        {
+          "word": "Baking",
+          "start": 0.03,
+          "end": 0.439
+        },
+        {
+          "word": "is",
+          "start": 0.439,
+          "end": 0.643
+        },
+        {
+          "word": "very",
+          "start": 0.643,
+          "end": 1.052
+        },
+        {
+          "word": "good",
+          "start": 1.052,
+          "end": 1.256
+        },
+        {
+          "word": "for",
+          "start": 1.256,
+          "end": 1.461
+        },
+        {
+          "word": "focusing",
+          "start": 1.461,
+          "end": 2.074
+        },
+        {
+          "word": "the",
+          "start": 2.074,
+          "end": 2.278
+        },
+        {
+          "word": "mind",
+          "start": 2.278,
+          "end": 2.483
+        },
+        {
+          "word": "because",
+          "start": 2.483,
+          "end": 3.445
+        },
+        {
+          "word": "it",
+          "start": 3.445,
+          "end": 3.649
+        },
+        {
+          "word": "often",
+          "start": 3.649,
+          "end": 4.058
+        },
+        {
+          "word": "relies",
+          "start": 4.058,
+          "end": 4.467
+        },
+        {
+          "word": "on",
+          "start": 4.467,
+          "end": 4.671
+        },
+        {
+          "word": "very",
+          "start": 4.671,
+          "end": 5.08
+        },
+        {
+          "word": "exact",
+          "start": 5.08,
+          "end": 5.488
+        },
+        {
+          "word": "measurements.",
+          "start": 5.488,
+          "end": 6.306
+        }
+      ]
+    },
+    {
+      "id": "v03_g0004",
+      "wav": "wavs/v03_g0004.wav",
+      "text": "I got the habit of visiting the church cemetery from my father, and of reading the newspaper, too.",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 4,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 5.009,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 5.329,
+        "start_s": 0.14,
+        "end_s": 5.148
+      },
+      "segments": [
+        {
+          "start": 0.04,
+          "end": 3.103,
+          "dur": 3.063
+        },
+        {
+          "start": 3.372,
+          "end": 4.939,
+          "dur": 1.566
+        }
+      ],
+      "words": [
+        {
+          "word": "I",
+          "start": 0.04,
+          "end": 0.205
+        },
+        {
+          "word": "got",
+          "start": 0.205,
+          "end": 0.371
+        },
+        {
+          "word": "the",
+          "start": 0.371,
+          "end": 0.536
+        },
+        {
+          "word": "habit",
+          "start": 0.536,
+          "end": 0.867
+        },
+        {
+          "word": "of",
+          "start": 0.867,
+          "end": 1.032
+        },
+        {
+          "word": "visiting",
+          "start": 1.032,
+          "end": 1.528
+        },
+        {
+          "word": "the",
+          "start": 1.528,
+          "end": 1.693
+        },
+        {
+          "word": "church",
+          "start": 1.693,
+          "end": 1.859
+        },
+        {
+          "word": "cemetery",
+          "start": 1.859,
+          "end": 2.52
+        },
+        {
+          "word": "from",
+          "start": 2.52,
+          "end": 2.685
+        },
+        {
+          "word": "my",
+          "start": 2.685,
+          "end": 2.85
+        },
+        {
+          "word": "father,",
+          "start": 2.85,
+          "end": 3.45
+        },
+        {
+          "word": "and",
+          "start": 3.45,
+          "end": 3.615
+        },
+        {
+          "word": "of",
+          "start": 3.615,
+          "end": 3.781
+        },
+        {
+          "word": "reading",
+          "start": 3.781,
+          "end": 4.111
+        },
+        {
+          "word": "the",
+          "start": 4.111,
+          "end": 4.277
+        },
+        {
+          "word": "newspaper,",
+          "start": 4.277,
+          "end": 4.773
+        },
+        {
+          "word": "too.",
+          "start": 4.773,
+          "end": 4.938
+        }
+      ]
+    },
+    {
+      "id": "v03_g0005",
+      "wav": "wavs/v03_g0005.wav",
+      "text": "The monkey climbed up the tree and looked down at the river and the lake every day.",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 5,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 4.819,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 5.155,
+        "start_s": 0.14,
+        "end_s": 4.959
+      },
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 1.457,
+          "dur": 1.427
+        },
+        {
+          "start": 1.756,
+          "end": 3.043,
+          "dur": 1.287
+        },
+        {
+          "start": 3.322,
+          "end": 3.941,
+          "dur": 0.619
+        },
+        {
+          "start": 4.131,
+          "end": 4.799,
+          "dur": 0.669
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.03,
+          "end": 0.197
+        },
+        {
+          "word": "monkey",
+          "start": 0.197,
+          "end": 0.53
+        },
+        {
+          "word": "climbed",
+          "start": 0.53,
+          "end": 0.864
+        },
+        {
+          "word": "up",
+          "start": 0.864,
+          "end": 1.031
+        },
+        {
+          "word": "the",
+          "start": 1.031,
+          "end": 1.197
+        },
+        {
+          "word": "tree",
+          "start": 1.197,
+          "end": 1.364
+        },
+        {
+          "word": "and",
+          "start": 1.364,
+          "end": 1.83
+        },
+        {
+          "word": "looked",
+          "start": 1.83,
+          "end": 2.163
+        },
+        {
+          "word": "down",
+          "start": 2.163,
+          "end": 2.33
+        },
+        {
+          "word": "at",
+          "start": 2.33,
+          "end": 2.497
+        },
+        {
+          "word": "the",
+          "start": 2.497,
+          "end": 2.664
+        },
+        {
+          "word": "river",
+          "start": 2.664,
+          "end": 2.997
+        },
+        {
+          "word": "and",
+          "start": 2.997,
+          "end": 3.443
+        },
+        {
+          "word": "the",
+          "start": 3.443,
+          "end": 3.61
+        },
+        {
+          "word": "lake",
+          "start": 3.61,
+          "end": 4.133
+        },
+        {
+          "word": "every",
+          "start": 4.133,
+          "end": 4.633
+        },
+        {
+          "word": "day.",
+          "start": 4.633,
+          "end": 4.8
+        }
+      ]
+    },
+    {
+      "id": "v03_c0003",
+      "wav": "wavs/v03_c0003.wav",
+      "text": "So, I can bring a couch and a washing machine.",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 3,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 3.063,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 3.367,
+        "start_s": 0.09,
+        "end_s": 3.153
+      },
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 3.033,
+          "dur": 3.003
+        }
+      ],
+      "words": [
+        {
+          "word": "So,",
+          "start": 0.03,
+          "end": 0.261
+        },
+        {
+          "word": "I",
+          "start": 0.261,
+          "end": 0.492
+        },
+        {
+          "word": "can",
+          "start": 0.492,
+          "end": 0.723
+        },
+        {
+          "word": "bring",
+          "start": 0.723,
+          "end": 0.954
+        },
+        {
+          "word": "a",
+          "start": 0.954,
+          "end": 1.185
+        },
+        {
+          "word": "couch",
+          "start": 1.185,
+          "end": 1.416
+        },
+        {
+          "word": "and",
+          "start": 1.416,
+          "end": 1.647
+        },
+        {
+          "word": "a",
+          "start": 1.647,
+          "end": 1.878
+        },
+        {
+          "word": "washing",
+          "start": 1.878,
+          "end": 2.34
+        },
+        {
+          "word": "machine.",
+          "start": 2.34,
+          "end": 3.033
+        }
+      ]
+    },
+    {
+      "id": "v03_c0010",
+      "wav": "wavs/v03_c0010.wav",
+      "text": "She asked me to run to the mail room and grab the mail.",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 10,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 3.093,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 3.413,
+        "start_s": 0.13,
+        "end_s": 3.223
+      },
+      "segments": [
+        {
+          "start": 0.04,
+          "end": 1.956,
+          "dur": 1.916
+        },
+        {
+          "start": 2.155,
+          "end": 2.983,
+          "dur": 0.828
+        }
+      ],
+      "words": [
+        {
+          "word": "She",
+          "start": 0.04,
+          "end": 0.236
+        },
+        {
+          "word": "asked",
+          "start": 0.236,
+          "end": 0.628
+        },
+        {
+          "word": "me",
+          "start": 0.628,
+          "end": 0.824
+        },
+        {
+          "word": "to",
+          "start": 0.824,
+          "end": 1.02
+        },
+        {
+          "word": "run",
+          "start": 1.02,
+          "end": 1.216
+        },
+        {
+          "word": "to",
+          "start": 1.216,
+          "end": 1.412
+        },
+        {
+          "word": "the",
+          "start": 1.412,
+          "end": 1.608
+        },
+        {
+          "word": "mail",
+          "start": 1.608,
+          "end": 1.804
+        },
+        {
+          "word": "room",
+          "start": 1.804,
+          "end": 2.199
+        },
+        {
+          "word": "and",
+          "start": 2.199,
+          "end": 2.395
+        },
+        {
+          "word": "grab",
+          "start": 2.395,
+          "end": 2.591
+        },
+        {
+          "word": "the",
+          "start": 2.591,
+          "end": 2.787
+        },
+        {
+          "word": "mail.",
+          "start": 2.787,
+          "end": 2.983
+        }
+      ]
+    },
+    {
+      "id": "v03_c0019",
+      "wav": "wavs/v03_c0019.wav",
+      "text": "When will you pack your suitcase?",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 19,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 1.866,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 2.218,
+        "start_s": 0.14,
+        "end_s": 2.006
+      },
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 1.806,
+          "dur": 1.776
+        }
+      ],
+      "words": [
+        {
+          "word": "When",
+          "start": 0.03,
+          "end": 0.252
+        },
+        {
+          "word": "will",
+          "start": 0.252,
+          "end": 0.474
+        },
+        {
+          "word": "you",
+          "start": 0.474,
+          "end": 0.696
+        },
+        {
+          "word": "pack",
+          "start": 0.696,
+          "end": 0.918
+        },
+        {
+          "word": "your",
+          "start": 0.918,
+          "end": 1.14
+        },
+        {
+          "word": "suitcase?",
+          "start": 1.14,
+          "end": 1.806
+        }
+      ]
+    },
+    {
+      "id": "v03_s0001",
+      "wav": "wavs/v03_s0001.wav",
+      "text": "I created a ticket number for you as a reference to this call.",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 1,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 3.353,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 3.622,
+        "start_s": 0.1,
+        "end_s": 3.452
+      },
+      "segments": [
+        {
+          "start": 0.04,
+          "end": 3.303,
+          "dur": 3.263
+        }
+      ],
+      "words": [
+        {
+          "word": "I",
+          "start": 0.04,
+          "end": 0.212
+        },
+        {
+          "word": "created",
+          "start": 0.212,
+          "end": 0.555
+        },
+        {
+          "word": "a",
+          "start": 0.555,
+          "end": 0.727
+        },
+        {
+          "word": "ticket",
+          "start": 0.727,
+          "end": 1.07
+        },
+        {
+          "word": "number",
+          "start": 1.07,
+          "end": 1.414
+        },
+        {
+          "word": "for",
+          "start": 1.414,
+          "end": 1.586
+        },
+        {
+          "word": "you",
+          "start": 1.586,
+          "end": 1.757
+        },
+        {
+          "word": "as",
+          "start": 1.757,
+          "end": 1.929
+        },
+        {
+          "word": "a",
+          "start": 1.929,
+          "end": 2.101
+        },
+        {
+          "word": "reference",
+          "start": 2.101,
+          "end": 2.788
+        },
+        {
+          "word": "to",
+          "start": 2.788,
+          "end": 2.96
+        },
+        {
+          "word": "this",
+          "start": 2.96,
+          "end": 3.131
+        },
+        {
+          "word": "call.",
+          "start": 3.131,
+          "end": 3.303
+        }
+      ]
+    },
+    {
+      "id": "v03_s0005",
+      "wav": "wavs/v03_s0005.wav",
+      "text": "I could definitely help you with that one, OK?",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 5,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 2.245,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 2.554,
+        "start_s": 0.12,
+        "end_s": 2.365
+      },
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 2.215,
+          "dur": 2.185
+        }
+      ],
+      "words": [
+        {
+          "word": "I",
+          "start": 0.03,
+          "end": 0.186
+        },
+        {
+          "word": "could",
+          "start": 0.186,
+          "end": 0.342
+        },
+        {
+          "word": "definitely",
+          "start": 0.342,
+          "end": 1.123
+        },
+        {
+          "word": "help",
+          "start": 1.123,
+          "end": 1.279
+        },
+        {
+          "word": "you",
+          "start": 1.279,
+          "end": 1.435
+        },
+        {
+          "word": "with",
+          "start": 1.435,
+          "end": 1.591
+        },
+        {
+          "word": "that",
+          "start": 1.591,
+          "end": 1.747
+        },
+        {
+          "word": "one,",
+          "start": 1.747,
+          "end": 2.059
+        },
+        {
+          "word": "OK?",
+          "start": 2.059,
+          "end": 2.215
+        }
+      ]
+    },
+    {
+      "id": "v03_s0013",
+      "wav": "wavs/v03_s0013.wav",
+      "text": "How may we assist you today?",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 13,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 1.706,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 1.962,
+        "start_s": 0.09,
+        "end_s": 1.796
+      },
+      "segments": [
+        {
+          "start": 0.08,
+          "end": 1.537,
+          "dur": 1.457
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "start": 0.08,
+          "end": 0.262
+        },
+        {
+          "word": "may",
+          "start": 0.262,
+          "end": 0.444
+        },
+        {
+          "word": "we",
+          "start": 0.444,
+          "end": 0.626
+        },
+        {
+          "word": "assist",
+          "start": 0.626,
+          "end": 0.991
+        },
+        {
+          "word": "you",
+          "start": 0.991,
+          "end": 1.173
+        },
+        {
+          "word": "today?",
+          "start": 1.173,
+          "end": 1.537
+        }
+      ]
+    },
+    {
+      "id": "v03_s0019",
+      "wav": "wavs/v03_s0019.wav",
+      "text": "This chat will be recorded for quality assurance purposes and for further follow-up if needed.",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 19,
+      "language": "en",
+      "voice": "voice-03",
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "duration_s": 4.699,
+      "sample_rate": 22050,
+      "channels": 1,
+      "subtype": "PCM_16",
+      "trim": {
+        "raw_duration_s": 5.027,
+        "start_s": 0.12,
+        "end_s": 4.819
+      },
+      "segments": [
+        {
+          "start": 0.04,
+          "end": 4.669,
+          "dur": 4.63
+        }
+      ],
+      "words": [
+        {
+          "word": "This",
+          "start": 0.04,
+          "end": 0.205
+        },
+        {
+          "word": "chat",
+          "start": 0.205,
+          "end": 0.371
+        },
+        {
+          "word": "will",
+          "start": 0.371,
+          "end": 0.536
+        },
+        {
+          "word": "be",
+          "start": 0.536,
+          "end": 0.701
+        },
+        {
+          "word": "recorded",
+          "start": 0.701,
+          "end": 1.197
+        },
+        {
+          "word": "for",
+          "start": 1.197,
+          "end": 1.363
+        },
+        {
+          "word": "quality",
+          "start": 1.363,
+          "end": 1.859
+        },
+        {
+          "word": "assurance",
+          "start": 1.859,
+          "end": 2.52
+        },
+        {
+          "word": "purposes",
+          "start": 2.52,
+          "end": 3.016
+        },
+        {
+          "word": "and",
+          "start": 3.016,
+          "end": 3.182
+        },
+        {
+          "word": "for",
+          "start": 3.182,
+          "end": 3.347
+        },
+        {
+          "word": "further",
+          "start": 3.347,
+          "end": 3.678
+        },
+        {
+          "word": "follow-up",
+          "start": 3.678,
+          "end": 4.174
+        },
+        {
+          "word": "if",
+          "start": 4.174,
+          "end": 4.339
+        },
+        {
+          "word": "needed.",
+          "start": 4.339,
+          "end": 4.67
+        }
+      ]
+    }
+  ]
+}
