@@ -88,7 +88,12 @@ def trim_silence(audio: np.ndarray, sr: int) -> tuple[np.ndarray, int, int]:
     return audio[first:last], first, last
 
 
-def vad_segments(audio: np.ndarray, sr: int) -> list[dict]:
+def vad_segments(
+    audio: np.ndarray,
+    sr: int,
+    merge_gap_ms: float = MERGE_GAP_MS,
+    min_segment_ms: float = MIN_SEGMENT_MS,
+) -> list[dict]:
     """Energy VAD -> list of {start,end} speech segments in seconds."""
     frame = max(1, int(sr * FRAME_MS / 1000.0))
     hop = max(1, int(sr * HOP_MS / 1000.0))
@@ -123,7 +128,7 @@ def vad_segments(audio: np.ndarray, sr: int) -> list[dict]:
     merged = []
     for s, e in spans:
         s, e = max(0.0, s - half), e + half
-        if merged and s - merged[-1][1] <= MERGE_GAP_MS / 1000.0:
+        if merged and s - merged[-1][1] <= merge_gap_ms / 1000.0:
             merged[-1][1] = e
         else:
             merged.append([s, e])
@@ -131,7 +136,7 @@ def vad_segments(audio: np.ndarray, sr: int) -> list[dict]:
     segments = [
         {"start": round(s, 3), "end": round(e, 3), "dur": round(e - s, 3)}
         for s, e in merged
-        if (e - s) * 1000.0 >= MIN_SEGMENT_MS
+        if (e - s) * 1000.0 >= min_segment_ms
     ]
     return segments
 

@@ -1,0 +1,62 @@
+{
+  "v00": {
+    "speaker_id": 0,
+    "style": "male, narration",
+    "engine_voice_id": "voice-00",
+    "clips": 10
+  },
+  "v01": {
+    "speaker_id": 1,
+    "style": "female, narration",
+    "engine_voice_id": "voice-01",
+    "clips": 10
+  },
+  "v02": {
+    "speaker_id": 2,
+    "style": "male, conversational",
+    "engine_voice_id": "voice-02",
+    "clips": 10
+  },
+  "v03": {
+    "speaker_id": 3,
+    "style": "male, narration, deep steady read (selected)",
+    "engine_voice_id": "voice-03",
+    "clips": 10
+  },
+  "v04": {
+    "speaker_id": 4,
+    "style": "male, conversational",
+    "engine_voice_id": "voice-04",
+    "clips": 10
+  },
+  "v05": {
+    "speaker_id": 5,
+    "style": "male, educational",
+    "engine_voice_id": "voice-05",
+    "clips": 10
+  },
+  "v06": {
+    "speaker_id": 6,
+    "style": "male, narration",
+    "engine_voice_id": "voice-06",
+    "clips": 10
+  },
+  "v07": {
+    "speaker_id": 7,
+    "style": "male, conversational",
+    "engine_voice_id": "voice-07",
+    "clips": 10
+  },
+  "v08": {
+    "speaker_id": 8,
+    "style": "male, educational",
+    "engine_voice_id": "voice-08",
+    "clips": 10
+  },
+  "v09": {
+    "speaker_id": 9,
+    "style": "male, advertising",
+    "engine_voice_id": "voice-09",
+    "clips": 10
+  }
+}
