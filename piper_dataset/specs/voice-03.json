@@ -1,0 +1,70 @@
+{
+  "voice": "voice-03",
+  "voice_id": "voice-03",
+  "style": "male, narration, deep steady read",
+  "tier": "selected",
+  "language": "en",
+  "sample_source_duration_s": 22.28,
+  "items": [
+    {
+      "id": "v03_g0002",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 2,
+      "text": "Baking is very good for focusing the mind because it often relies on very exact measurements."
+    },
+    {
+      "id": "v03_g0004",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 4,
+      "text": "I got the habit of visiting the church cemetery from my father, and of reading the newspaper, too."
+    },
+    {
+      "id": "v03_g0005",
+      "source": "0000000001_0300000050_General.txt",
+      "source_line": 5,
+      "text": "The monkey climbed up the tree and looked down at the river and the lake every day."
+    },
+    {
+      "id": "v03_c0003",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 3,
+      "text": "So, I can bring a couch and a washing machine."
+    },
+    {
+      "id": "v03_c0010",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 10,
+      "text": "She asked me to run to the mail room and grab the mail."
+    },
+    {
+      "id": "v03_c0019",
+      "source": "3000000001_3000000300_Chat.txt",
+      "source_line": 19,
+      "text": "When will you pack your suitcase?"
+    },
+    {
+      "id": "v03_s0001",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 1,
+      "text": "I created a ticket number for you as a reference to this call."
+    },
+    {
+      "id": "v03_s0005",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 5,
+      "text": "I could definitely help you with that one, OK?"
+    },
+    {
+      "id": "v03_s0013",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 13,
+      "text": "How may we assist you today?"
+    },
+    {
+      "id": "v03_s0019",
+      "source": "4000000001_4000000300_CustomerService.txt",
+      "source_line": 19,
+      "text": "This chat will be recorded for quality assurance purposes and for further follow-up if needed."
+    }
+  ]
+}

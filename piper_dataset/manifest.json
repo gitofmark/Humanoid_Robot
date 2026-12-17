@@ -1,0 +1,16 @@
+{
+  "language": "en",
+  "sample_rate": 22050,
+  "clips_per_voice": 10,
+  "voices": {
+    "voice-03": {
+      "voice_id": "voice-03",
+      "style": "male, narration, deep steady read",
+      "tier": "selected",
+      "clips": 10,
+      "total_duration_s": 36.189,
+      "dataset_dir": "voice-03",
+      "built_utc": "2026-12-17T12:05:48Z"
+    }
+  }
+}
